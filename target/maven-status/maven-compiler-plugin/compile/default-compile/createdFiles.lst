@@ -1,0 +1,5 @@
+com\mycompany\store\resources\JakartaEE11Resource.class
+models\Category.class
+servlet\SvItems.class
+com\mycompany\store\JakartaRestConfiguration.class
+models\Item.class
